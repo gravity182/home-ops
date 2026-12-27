@@ -19,7 +19,7 @@ spec:
           app:
             image:
               repository: mrusse08/soularr
-              tag: latest@sha256:44b857d0bd76964be8af4a625e674b4d20066fbfe26293cb3ae0ee0ed4a168d6
+              tag: latest@sha256:af444c61b7b6f7b6a473198c9c113a184620cf6b34ed32138c18ef46eb3839d9
             env:
               SCRIPT_INTERVAL: "3600"
               LIDARR_API_KEY:
